@@ -1,2 +1,2 @@
 # rescue-vision-ai
-An ai website based disaster management
+An ai website based  on disaster management
